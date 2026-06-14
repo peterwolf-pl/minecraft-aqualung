@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "aqualung",
+	"version": "1.1.0",
+	"name": "Aqualung",
+	"description": "Adds a wearable glass aqualung and a glass-cased torch that shines underwater.",
+	"authors": [
+		"Piotrek"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.piotrek.aqualung.AqualungMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

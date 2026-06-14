@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"key": {
+		"G": "minecraft:glass",
+		"T": "minecraft:torch"
+	},
+	"pattern": [
+		"GGG",
+		"GTG",
+		"GGG"
+	],
+	"result": {
+		"id": "aqualung:glass_cased_torch"
+	}
+}

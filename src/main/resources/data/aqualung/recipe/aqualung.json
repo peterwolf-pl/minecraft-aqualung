@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"G": "minecraft:glass",
+		"N": "minecraft:nautilus_shell",
+		"T": "minecraft:turtle_scute"
+	},
+	"pattern": [
+		"GGG",
+		"GNG",
+		" T "
+	],
+	"result": {
+		"id": "aqualung:aqualung"
+	}
+}

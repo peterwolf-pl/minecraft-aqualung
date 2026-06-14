@@ -1,0 +1,10 @@
+{
+	"variants": {
+		"waterlogged=false": {
+			"model": "aqualung:block/glass_cased_torch"
+		},
+		"waterlogged=true": {
+			"model": "aqualung:block/glass_cased_torch"
+		}
+	}
+}
